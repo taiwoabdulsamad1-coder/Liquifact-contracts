@@ -4,6 +4,8 @@
 import re
 import sys
 
+import utils.transport
+import utils.session
 def resolve_keys_rs():
     path = "escrow/src/keys.rs"
     with open(path, "r") as f:
